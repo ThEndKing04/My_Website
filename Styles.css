@@ -1,0 +1,15 @@
+body {
+    color: #020972;
+}
+
+.title {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+ul>li {
+    margin-left: 2em;
+}
