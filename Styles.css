@@ -2,8 +2,12 @@ body {
     color: #020972;
 }
 
-.title {
+h1 .title {
     font-family: 'Courier New', Courier, monospace;
+}
+
+a[src="Katsu_Curry.jpg"] {
+    margin-left: 1em;
 }
 
 h2 {
