@@ -1,0 +1,15 @@
+body {
+    text-align: center;
+    background: #2A7B9B;
+    background: radial-gradient(circle, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 0.52) 50%, rgba(42, 123, 155, 1) 100%);
+}
+
+img {
+    max-width: 20%;
+    max-height: 20%;
+}
+
+div {
+    padding: 2%;
+    border-style: double;
+}

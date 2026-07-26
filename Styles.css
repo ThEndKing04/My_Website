@@ -1,13 +1,19 @@
 body {
     color: #020972;
+    background-color: rgb(247, 246, 187);
+    text-align: center;
 }
 
-h1 .title {
+header {
     font-family: 'Courier New', Courier, monospace;
+    padding: 1%;
+    background-color: #c98f59;
 }
 
-a[src="Katsu_Curry.jpg"] {
-    margin-left: 1em;
+#Katsu_Curry {
+    border-style: groove;
+    border-color: #724f02;
+    border-width: thick;
 }
 
 h2 {
@@ -15,5 +21,10 @@ h2 {
 }
 
 ul>li {
-    margin-left: 2em;
+    margin-left: 47%;
+    text-align: left;
+}
+
+footer {
+    padding-top: 25%;
 }
