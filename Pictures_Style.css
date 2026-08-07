@@ -4,12 +4,30 @@ body {
     background: radial-gradient(circle, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 0.52) 50%, rgba(42, 123, 155, 1) 100%);
 }
 
-img {
-    max-width: 20%;
-    max-height: 20%;
-}
+
 
 div {
     padding: 2%;
     border-style: double;
+}
+
+@media (max-width: 800px) {
+  img {
+    max-width: 70%;
+    max-height: 70%;
+}  
+}
+
+@media (min-width: 801px) {
+    img {
+    max-width: 50%;
+    max-height: 50%;
+    }
+}
+
+@media (min-width: 1200px) {
+    img {
+    max-width: 35%;
+    max-height: 35%;
+    }
 }

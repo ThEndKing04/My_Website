@@ -28,3 +28,27 @@ ul>li {
 footer {
     padding-top: 25%;
 }
+
+@media (max-width: 800px) {
+  img {
+    max-width: 70%;
+    max-height: 70%;
+}  
+    header {
+        font-size: 75%;
+    }
+}
+
+@media (min-width: 801px) {
+    img {
+    max-width: 50%;
+    max-height: 50%;
+    }
+}
+
+@media (min-width: 1200px) {
+    img {
+    max-width: 35%;
+    max-height: 35%;
+    }
+}
