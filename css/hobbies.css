@@ -11,6 +11,12 @@ a {
     flex-basis: 25%;
 }
 
+/*Google Font implementation*/
+
+p {
+  font-family: "Inter", sans-serif;
+}
+
 nav {
     display: flex;
 }
