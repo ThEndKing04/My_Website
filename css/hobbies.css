@@ -1,0 +1,59 @@
+body {
+    text-align: center;
+    background: #2A7B9B;
+    background: radial-gradient(circle, rgb(216, 163, 65) 0%, rgba(238, 136, 41, 0.52) 50%, rgb(216, 163, 65) 100%);
+}
+
+/*Serves as the flex boxes for the navbar*/
+a {
+    border-style: double;
+    padding: 1%;
+    flex-basis: 25%;
+}
+
+nav {
+    display: flex;
+}
+
+header {
+    font-family: 'Courier New', Courier, monospace;
+    padding: 1%;
+    background-color: #ecbc1f3a;
+}
+
+div {
+    border-style: double;
+}
+
+/*Scales the navbar along with the grid*/
+@media (max-width: 800px) {
+    nav {
+        flex-direction: column;
+    }
+
+    div {
+        padding-bottom: 2%;
+    }
+}
+
+@media (min-width: 801px) {
+    .grid {
+        display: grid;
+        grid-template-columns: 50% 50%;
+    }
+
+    nav {
+        flex-direction: row;
+    }
+}
+
+@media (min-width: 1200px) {
+    .grid {
+        display: grid;
+        grid-template-columns: 33% 33% 33%;
+    }
+
+    nav {
+        flex-direction: row;
+    }
+}

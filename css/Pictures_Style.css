@@ -3,41 +3,51 @@ body {
     background: #2A7B9B;
     background: radial-gradient(circle, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 0.52) 50%, rgba(42, 123, 155, 1) 100%);
 }
+
 /*Serves as the flex boxes for the navbar*/
-    a {
-        border-style:double;
-        flex-basis: 25%;
-    }
+a {
+    border-style: double;
+    padding: 1%;
+    flex-basis: 25%;
+}
 
-        nav {
-        display: flex;
-    }
+nav {
+    display: flex;
+}
 
-    header {
-        font-family: 'Courier New', Courier, monospace;
-        padding: 1%;
-        background-color: #7159c970;
-    }
+header {
+    font-family: 'Courier New', Courier, monospace;
+    padding: 1%;
+    background-color: #7159c970;
+}
 
 div {
     border-style: double;
 }
+
 /*Image scaling to ensure the pictures are neither too big or small depending on screen resolution*/
 @media (max-width: 800px) {
     img {
-    max-width: 70%;
-    max-height: 70%;
-}  
+        max-width: 70%;
+        max-height: 70%;
+    }
+
     nav {
         flex-direction: column;
+    }
+
+    img {
+        padding-top: 2%;
     }
 }
 
 @media (min-width: 801px) {
     img {
-    max-width: 50%;
-    max-height: 50%;
+        max-width: 50%;
+        max-height: 50%;
+        padding-top: 3%;
     }
+
     nav {
         flex-direction: row;
     }
@@ -48,12 +58,16 @@ div {
         display: grid;
         grid-template-columns: 33% 33% 33%;
     }
-    
-    img {
-    max-width: 75%;
-    max-height: 75%;
+
+    img#chickadee {
+        padding-top: 15%;
     }
-    
+
+    img {
+        max-width: 75%;
+        max-height: 75%;
+    }
+
     nav {
         flex-direction: row;
     }

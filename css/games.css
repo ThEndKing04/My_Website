@@ -1,12 +1,17 @@
 body {
     text-align: center;
     background: #cfa26891;
-    
+
 }
 
 a {
-border-style:double;
-flex-basis: 25%;
+    border-style: double;
+    padding: 1%;
+    flex-basis: 25%;
+}
+
+nav {
+    display: flex;
 }
 
 header {
@@ -15,33 +20,46 @@ header {
     background-color: #c9b85970;
 }
 
-nav {
-    display: flex;
-    flex-direction: row;
-}
-
 div {
     padding: 2%;
     border-style: double;
 }
+
+section#SMT4 {
+    padding-top: 3%;
+}
+
 /*Image scaling to ensure the pictures are neither too big or small depending on screen resolution*/
 @media (max-width: 800px) {
-  img {
-    max-width: 70%;
-    max-height: 70%;
-}  
+    img {
+        max-width: 70%;
+        max-height: 70%;
+    }
+
+    p {
+        font-size: 80%;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
 }
 
 @media (min-width: 801px) {
     img {
-    max-width: 50%;
-    max-height: 50%;
+        max-width: 50%;
+        max-height: 50%;
+    }
+
+    nav {
+        flex-direction: row;
     }
 }
 
 @media (min-width: 1200px) {
     img {
-    max-width: 35%;
-    max-height: 35%;
+        max-width: 35%;
+        max-height: 35%;
     }
 }
